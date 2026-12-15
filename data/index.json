@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-01T12:26:23.782126+00:00",
+  "generated_at": "2026-12-15T12:17:10.377002+00:00",
   "months": [
+    {
+      "file": "agenda-2026-12.json",
+      "ics_file": "agenda-2026-12.ics",
+      "year": 2026,
+      "month": 12,
+      "label": "Dezembro/2026",
+      "payload_generated_at": "2026-12-15T12:17:07.938822+00:00",
+      "agenda_year": 2026,
+      "agenda_month": 12,
+      "agenda_label": "Dezembro/2026",
+      "competence_year": 2026,
+      "competence_month": 11,
+      "competence_label": "Novembro/2026",
+      "counts": {
+        "tributos": 298,
+        "declaracoes": 11,
+        "adjusted": 27
+      },
+      "schema_version": "1.1.0",
+      "source_monthly_page_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro",
+      "source_xlsx_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/anexo-ade-corat-no-95-de-26-11-26.xlsx"
+    },
     {
       "file": "agenda-2026-11.json",
       "ics_file": "agenda-2026-11.ics",
