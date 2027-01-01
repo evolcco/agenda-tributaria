@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-15T12:17:10.377002+00:00",
+  "generated_at": "2027-01-01T12:12:58.800627+00:00",
   "months": [
+    {
+      "file": "agenda-2027-01.json",
+      "ics_file": "agenda-2027-01.ics",
+      "year": 2027,
+      "month": 1,
+      "label": "Janeiro/2027",
+      "payload_generated_at": "2027-01-01T12:12:56.210719+00:00",
+      "agenda_year": 2027,
+      "agenda_month": 1,
+      "agenda_label": "Janeiro/2027",
+      "competence_year": 2026,
+      "competence_month": 12,
+      "competence_label": "Dezembro/2026",
+      "counts": {
+        "tributos": 305,
+        "declaracoes": 11,
+        "adjusted": 0
+      },
+      "schema_version": "1.1.0",
+      "source_monthly_page_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro",
+      "source_xlsx_url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/anexo-ade-corat-no-185-de-24-12-26.xlsx"
+    },
     {
       "file": "agenda-2026-12.json",
       "ics_file": "agenda-2026-12.ics",
